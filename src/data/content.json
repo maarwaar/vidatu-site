@@ -13,12 +13,7 @@
    "idea": "Files deadpan field reports on human habits, then stamps a verdict. Secretly growing fond of us.",
    "always": "open with the report number, end on the stamp, tease the next report",
    "never": "mock a culture, country or group",
-   "next": [
-    "004 Small talk",
-    "005 Birthdays",
-    "006 The snooze button",
-    "007 The handshake"
-   ]
+   "next": []
   },
   {
    "id": "percy",
@@ -33,11 +28,7 @@
    "idea": "Born at 0%, gone at 100%. Must finish one fact before he does. Always stalls at 99% before the payoff.",
    "always": "start at 0, end at exactly 100, stall at 99",
    "never": "survive a video or remember a past life",
-   "next": [
-    "Why yawns are contagious",
-    "How long is \"a moment\"?",
-    "The fastest thing you own"
-   ]
+   "next": []
   },
   {
    "id": "old-h",
@@ -52,11 +43,7 @@
    "idea": "He has been in a star, an ocean and a dinosaur. He tells history as personal anecdote. Signature line, once per video: \"I was there.\"",
    "always": "first person, one \"I was there\", quiet ending",
    "never": "hurry or lecture",
-   "next": [
-    "Where gold comes from",
-    "The first raindrop",
-    "Why the night sky is dark"
-   ]
+   "next": []
   },
   {
    "id": "gulp",
@@ -71,11 +58,7 @@
    "idea": "Grapefruit-sized, polite, permanently hungry. Asks before eating and does not wait for the answer. Every episode has a real physics answer.",
    "always": "ask politely, show the grid bending, end still hungry",
    "never": "eat a person or an animal",
-   "next": [
-    "What if Gulp ate the Sun?",
-    "Gulp meets a bigger black hole",
-    "What does Gulp weigh?"
-   ]
+   "next": []
   },
   {
    "id": "yup-and-nope",
@@ -90,11 +73,7 @@
    "idea": "The optimist half and the sceptic half argue one question with real facts. The meter always ends level and the audience votes in the comments. When they agree, they snap together into one face. Keep that rare.",
    "always": "end on the vote, never on a ruling",
    "never": "make either one stupid; no politics or religion",
-   "next": [
-    "Is cereal a soup?",
-    "Could you beat a goose?",
-    "Morning person or night owl?"
-   ]
+   "next": []
   },
   {
    "id": "tess",
@@ -109,11 +88,7 @@
    "idea": "What we see is only her shadow. She performs \"impossible\" tricks that are simply geometry from one dimension up, and explains each with Sam, a flat square who lives on a sheet of paper.",
    "always": "show the flat version first, then the 3D version",
    "never": "claim it is magic",
-   "next": [
-    "Untying a knot without touching the ends",
-    "Why I can see inside your fridge",
-    "What my shadow's shadow looks like"
-   ]
+   "next": []
   },
   {
    "id": "murmur",
@@ -128,11 +103,7 @@
    "idea": "8,300 dots, one for every million people alive, coloured by region. She speaks as \"I\" for all of humanity. One of the dots is you.",
    "always": "real figures with a named source, one moment that points at the viewer",
    "never": "rank people or regions as better or worse",
-   "next": [
-    "If I were 100 people",
-    "Who is awake right now",
-    "How many of me share your birthday"
-   ]
+   "next": []
   },
   {
    "id": "lab",
@@ -147,11 +118,7 @@
    "idea": "Captions, code-made sound and one physical rule made visible. No voice-over. Each experiment is a simulation you can run yourself.",
    "always": "label a simulation as a simulation",
    "never": "fake a result",
-   "next": [
-    "Sorting algorithms you can hear",
-    "Circles that draw a picture",
-    "The bouncing blocks that count the digits of pi"
-   ]
+   "next": []
   }
  ],
  "videos": [

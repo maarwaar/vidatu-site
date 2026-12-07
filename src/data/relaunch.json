@@ -272,5 +272,282 @@
   "topic": "humans",
   "img": "v/murmur-4.jpg",
   "checkedOn": "27 Nov 2026"
+ },
+ {
+  "show": "oob",
+  "n": 8,
+  "slug": "flat-pack-furniture",
+  "title": "An alien watches humans build furniture",
+  "answer": "Humans buy furniture in a flat box and build it themselves. In experiments, people who built a simple storage box would pay about 63% more for it than for the same box ready-made. But only if they finished it: built and then taken apart, or left unfinished, it was worth nothing extra.",
+  "notes": [
+   {
+    "text": "Norton, Mochon & Ariely (2012), \"The IKEA effect: When labor leads to love\", Journal of Consumer Psychology 22(3), 453–460.",
+    "link": "https://doi.org/10.1016/j.jcps.2011.08.002"
+   }
+  ],
+  "pin": "What did you build that you are weirdly proud of?",
+  "transcript": [
+   "Field report eight. Subject: humans.",
+   "They buy furniture in a flat box.",
+   "Then they build it themselves. All evening.",
+   "There are always pieces left over.",
+   "Researchers asked people to build a storage box.",
+   "Builders would pay sixty-three percent more for their own.",
+   "Unless they did not finish it. Then, nothing extra.",
+   "Verdict:",
+   "Devoted. They love what they suffer for.",
+   "What did you build?"
+  ],
+  "checked": {
+   "claim": "People valued a storage box they built themselves about 63% more than the same box pre-built, but not if it was unfinished or taken apart",
+   "verdict": "Confirmed"
+  },
+  "topic": "humans",
+  "img": "v/oob-8.jpg",
+  "checkedOn": "7 Dec 2026"
+ },
+ {
+  "show": "murmur",
+  "n": 5,
+  "slug": "one-in-ten-is-left-handed",
+  "title": "One in ten of these dots is left-handed",
+  "answer": "Murmur is everyone alive, one dot per million people. About one dot in ten writes with the left hand: the largest study, of 2.4 million people, puts it at 10.6%. Count it differently and the share runs from about 9% to 18%, and it is lower where children were made to switch hands.",
+  "notes": [
+   {
+    "text": "Papadatou-Pastou et al. (2020), \"Human handedness: A meta-analysis\", Psychological Bulletin 146(6), 481–524.",
+    "link": "https://research-repository.st-andrews.ac.uk/handle/10023/19889"
+   }
+  ],
+  "pin": "Left or right? Tag the left-hander you know.",
+  "transcript": [
+   "I'm Murmur. Everyone alive, one dot per million.",
+   "Everyone who writes with their left hand…",
+   "light up.",
+   "Eight hundred and eighty dots.",
+   "About one in ten of me.",
+   "The biggest study counted 2.4 million people.",
+   "Ten point six percent.",
+   "Count differently, and it is nine to eighteen.",
+   "Fewer where children were made to switch.",
+   "Left or right? Find your dot."
+  ],
+  "checked": {
+   "claim": "About 10.6% of people are left-handed (9.3% to 18.1% depending on how it is measured)",
+   "verdict": "Confirmed"
+  },
+  "topic": "humans",
+  "img": "v/murmur-5.jpg",
+  "checkedOn": "7 Dec 2026"
+ },
+ {
+  "show": "yup-and-nope",
+  "n": 6,
+  "slug": "jellyfish-sting-should-you-pee-on-it",
+  "title": "Jellyfish sting: should you pee on it?",
+  "answer": "No. Urine can make the stinging cells fire more venom. Even the common advice to rinse with seawater made some stings worse in lab tests, while vinegar or picking off tentacles with tweezers did better. The right first aid depends on the species, so follow the local lifeguard.",
+  "notes": [
+   {
+    "text": "Cleveland Clinic, \"Should You Pee on a Jellyfish Sting?\"",
+    "link": "https://health.clevelandclinic.org/pee-jellyfish-sting"
+   },
+   {
+    "text": "Doyle et al. (2017), \"Evaluation of Cyanea capillata Sting Management Protocols…\", Toxins 9(7), 215.",
+    "link": "https://doi.org/10.3390/toxins9070215"
+   },
+   {
+    "text": "Yanagihara & Wilcox (2017), box jellyfish first aid study, University of Hawaii.",
+    "link": "https://www.hawaii.edu/news/2017/03/20/uh-researchers-current-jellyfish-sting-recommendations-can-worsen-stings/"
+   }
+  ],
+  "pin": "Pee, vinegar or tweezers? Vote.",
+  "transcript": [
+   "Jellyfish sting? Easy. Everyone says pee on it!",
+   "Everyone is wrong.",
+   "Urine can make the stinging cells fire more venom.",
+   "Fine! Rinse it with seawater, then!",
+   "Even that made some stings worse. Vinegar did better.",
+   "So vinegar always works!",
+   "Depends on the jellyfish. Ask the lifeguard.",
+   "Pee, vinegar or tweezers?"
+  ],
+  "checked": {
+   "claim": "Urine does not help a jellyfish sting and can make it worse; seawater rinsing worsened some stings in lab tests; vinegar or tweezers did better",
+   "verdict": "Confirmed"
+  },
+  "topic": "animals",
+  "img": "v/duo-6.jpg",
+  "checkedOn": "7 Dec 2026"
+ },
+ {
+  "show": "oob",
+  "n": 9,
+  "slug": "swearing",
+  "title": "An alien studies human swearing",
+  "answer": "When humans hurt themselves, they swear. In a study of 67 students holding a hand in ice water, repeating a swear word let them last longer and feel less pain than a neutral word. The effect is weaker in people who swear a lot every day.",
+  "notes": [
+   {
+    "text": "Stephens, Atkins & Kingston (2009), \"Swearing as a response to pain\", NeuroReport 20, 1056–1060.",
+    "link": "https://doi.org/10.1097/WNR.0b013e32832e64b1"
+   },
+   {
+    "text": "Stephens & Umland (2011), \"Swearing as a response to pain: effect of daily swearing frequency\", Journal of Pain.",
+    "link": null
+   }
+  ],
+  "pin": "Be honest: what do you say when you stub your toe? (Symbols only.)",
+  "transcript": [
+   "Field report nine. Subject: humans.",
+   "When they hurt themselves, they say forbidden words.",
+   "I assumed this was a malfunction.",
+   "Researchers had sixty-seven students hold a hand in ice water.",
+   "Swearing, they lasted longer. And it hurt less.",
+   "A polite word did nothing.",
+   "But the more they swear, the weaker it works.",
+   "Verdict:",
+   "Prescribed. Use sparingly.",
+   "What do you say? Symbols only."
+  ],
+  "checked": {
+   "claim": "Students repeating a swear word kept a hand in ice water longer and rated it less painful than with a neutral word",
+   "verdict": "Confirmed"
+  },
+  "topic": "humans",
+  "img": "v/oob-9.jpg",
+  "checkedOn": "7 Dec 2026"
+ },
+ {
+  "show": "tess",
+  "n": 5,
+  "slug": "the-rings-that-can-never-come-apart-it-is-geometry",
+  "title": "The rings that can never come apart (it is geometry)",
+  "answer": "Two solid linked rings cannot be separated in our three dimensions without a cut. With a fourth direction to move in, one ring can pass the other without touching. A flat creature cannot get a dot out of a closed circle, but you could lift it out from above; Tess does the same, one dimension higher.",
+  "notes": [
+   {
+    "text": "Standard topology: linked loops can be separated in four dimensions but not in three; see \"Use of topology in physical problems\", arXiv 1606.04070, appendix B.",
+    "link": "https://arxiv.org/abs/1606.04070"
+   }
+  ],
+  "pin": "Which magic trick should Tess do for real next?",
+  "transcript": [
+   "Magicians fake this one.",
+   "Two solid rings. Linked. No gap. No cut.",
+   "Pull all you like. They will never come apart.",
+   "Unless you ask me.",
+   "I move one ring in my direction.",
+   "It passes straight by. Without touching.",
+   "Sam has the same problem. A dot in a circle.",
+   "You could lift it out. From above.",
+   "In my world, nothing stays linked.",
+   "Magicians hate me."
+  ],
+  "checked": {
+   "claim": "Two linked loops can be separated without cutting in four dimensions, not in three",
+   "verdict": "Confirmed"
+  },
+  "topic": "maths",
+  "img": "v/tess-5.jpg",
+  "checkedOn": "7 Dec 2026"
+ },
+ {
+  "show": "yup-and-nope",
+  "n": 7,
+  "slug": "do-dogs-look-like-their-owners",
+  "title": "Do dogs look like their owners?",
+  "answer": "Partly yes. Strangers matched purebred dogs to their owners better than chance, but not mixed breeds, and the time spent together made no difference: owners seem to pick dogs that look like them. A later study found the resemblance is in the eyes; cover them and matching falls to chance.",
+  "notes": [
+   {
+    "text": "Roy & Christenfeld (2004), \"Do Dogs Resemble Their Owners?\", Psychological Science 15(5), 361–363.",
+    "link": "https://jhanley.biostat.mcgill.ca/c607/ch14/dogs_owners.pdf"
+   },
+   {
+    "text": "Nakajima (2013), \"Dogs and Owners Resemble Each Other in the Eye Region\", Anthrozoös.",
+    "link": "https://improbable.com/2014/01/09/dogs-eyes-resemble-their-owners-eyes-study-says/"
+   }
+  ],
+  "pin": "Does your dog look like you? Yup or Nope.",
+  "transcript": [
+   "Dogs look like their owners! Everyone knows it!",
+   "Coincidence. Funny photos.",
+   "Scientists tested it. Strangers could match them!",
+   "…Better than chance. Annoyingly.",
+   "But only purebreds. And years together changed nothing.",
+   "So people pick a dog that looks like them!",
+   "It's the eyes. Cover them, and nobody can tell.",
+   "Now I need to see your dog.",
+   "Does your dog look like you?"
+  ],
+  "checked": {
+   "claim": "Judges matched purebred dogs (not mixed breeds) to owners above chance; covering the eyes brought matching down to chance",
+   "verdict": "Confirmed"
+  },
+  "topic": "animals",
+  "img": "v/duo-7.jpg",
+  "checkedOn": "7 Dec 2026"
+ },
+ {
+  "show": "oob",
+  "n": 10,
+  "slug": "price-tag",
+  "title": "An alien watches humans taste a price",
+  "answer": "Researchers gave people the same wine with two different price tags. People liked the \"$45\" glass more than the \"$5\" one, and brain scans showed more activity in an area linked to pleasure. Same drink, different number.",
+  "notes": [
+   {
+    "text": "Plassmann, O'Doherty, Shiv & Rangel (2008), \"Marketing actions can modulate neural representations of experienced pleasantness\", PNAS 105(3), 1050–1054.",
+    "link": "https://doi.org/10.1073/pnas.0706929105"
+   }
+  ],
+  "pin": "Has a price tag ever fooled you?",
+  "transcript": [
+   "Field report ten. Subject: humans.",
+   "Researchers poured the same grape drink twice.",
+   "One glass said five dollars. One said forty-five.",
+   "They liked the forty-five more.",
+   "The scanner agreed. The pleasure area lit up more.",
+   "Same drink. Different number.",
+   "Verdict:",
+   "Delicious. They can taste the price.",
+   "Has a price tag fooled you?"
+  ],
+  "checked": {
+   "claim": "The same wine was rated more pleasant, with more medial orbitofrontal activity, when it carried a higher price",
+   "verdict": "Confirmed"
+  },
+  "topic": "humans",
+  "img": "v/oob-10.jpg",
+  "checkedOn": "7 Dec 2026"
+ },
+ {
+  "show": "tess",
+  "n": 6,
+  "slug": "the-yolk-out-the-shell-untouched-it-is-geometry",
+  "title": "The yolk out, the shell untouched (it is geometry)",
+  "answer": "A raw egg, no hole, no crack, and the yolk comes out. To a flat creature an egg is a circle with a dot inside: it cannot reach the dot, but you could, from above. Tess reaches in the same way, from a fourth direction.",
+  "notes": [
+   {
+    "text": "Standard four-dimensional geometry; see \"Flatland\" (1884).",
+    "link": null
+   }
+  ],
+  "pin": "What should Tess take out of something next?",
+  "transcript": [
+   "A raw egg. No hole. No crack.",
+   "I'd like the yolk, please.",
+   "Without breaking the shell.",
+   "I reach in from my direction.",
+   "And out.",
+   "Shell: still perfect.",
+   "Meet Sam. He lives on a flat page.",
+   "To Sam, an egg is a circle with a dot.",
+   "He can't reach the dot. You could. From above.",
+   "I did the same. One direction higher.",
+   "Breakfast?"
+  ],
+  "checked": {
+   "claim": "A being moving in a fourth dimension could reach inside a closed 3D object without breaking it, as we can reach inside a closed 2D shape",
+   "verdict": "Confirmed"
+  },
+  "topic": "maths",
+  "img": "v/tess-6.jpg",
+  "checkedOn": "7 Dec 2026"
  }
 ]

@@ -34,6 +34,14 @@ const YTS = {
   'murmur-4': ['4ubZQ0A5p6c', '2026-12-08'],
   'yup-and-nope-5': ['MBhgALCW1ew', '2026-12-11'],
   'tess-4': ['iXSUI2bE5aY', '2026-12-12'],
+  'oob-8': ['gUcE3eAfPI4', '2026-12-13'],
+  'murmur-5': ['DZvmiNIItsw', '2026-12-14'],
+  'yup-and-nope-6': ['dqeklgu7kW4', '2026-12-15'],
+  'oob-9': ['uD38oYBIV6Y', '2026-12-16'],
+  'tess-5': ['udX6GYDpG8k', '2026-12-17'],
+  'yup-and-nope-7': ['-YYB22Lgj_w', '2026-12-18'],
+  'oob-10': ['EXirzspsyA4', '2026-12-19'],
+  'tess-6': ['Re7VMfuqTlI', '2026-12-20'],
 };
 // Not on YouTube (28 Nov 2026): deleted from Studio after the topic gate, or never uploaded. Their pages keep the explanation and sources.
 export const RETIRED = new Set(['oob-1', 'oob-3', 'percy-1', 'percy-2', 'percy-3', 'old-h-1', 'old-h-2', 'old-h-3', 'gulp-1', 'gulp-2', 'gulp-3', 'tess-1', 'murmur-2', 'yup-and-nope-3']);

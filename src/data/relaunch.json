@@ -549,5 +549,243 @@
   "topic": "maths",
   "img": "v/tess-6.jpg",
   "checkedOn": "7 Dec 2026"
+ },
+ {
+  "show": "yup-and-nope",
+  "n": 8,
+  "slug": "could-you-outrun-an-elephant",
+  "title": "Could you outrun an elephant?",
+  "answer": "Probably not. Elephants never lift all four feet off the ground, so in the strict sense they never run, but their fast walk was clocked at about 25 km/h (15 mph). Keeping up means holding a 3:52 mile pace; the mile world record is 3:43.",
+  "notes": [
+   {
+    "text": "Hutchinson, Famini, Lair & Kram (2003), \"Are fast-moving elephants really running?\", Nature 422, 493–494.",
+    "link": "https://doi.org/10.1038/422493a"
+   }
+  ],
+  "pin": "Run, hide or climb? Vote.",
+  "transcript": [
+   "Could you outrun an elephant? Easy. They cannot even run!",
+   "True. They never lift all four feet off the ground.",
+   "Ha! So it just walks!",
+   "A very fast walk. About twenty-five kilometres an hour.",
+   "…Is that fast?",
+   "Keep up with it, and you are running a 3:52 mile.",
+   "The record is 3:43!",
+   "So could you outrun it?"
+  ],
+  "checked": {
+   "claim": "Asian elephants reached about 6.8 m/s (25 km/h) while always keeping at least one foot on the ground",
+   "verdict": "Confirmed"
+  },
+  "topic": "animals",
+  "img": "v/duo-8.jpg",
+  "checkedOn": "11 Dec 2026"
+ },
+ {
+  "show": "yup-and-nope",
+  "n": 9,
+  "slug": "could-you-outrun-a-grizzly",
+  "title": "Could you outrun a grizzly bear?",
+  "answer": "No, and you should not try. Grizzlies can run over 48 km/h (30 mph), faster than Olympic sprinters; running can make a bear chase you, and climbing a tree does not help because grizzlies climb too. Park rangers say: do not run; if it follows, stop and hold your ground.",
+  "notes": [
+   {
+    "text": "US National Park Service, \"Staying Safe Around Bears\".",
+    "link": "https://www.nps.gov/subjects/bears/safety.htm"
+   },
+   {
+    "text": "Yellowstone National Park (NPS), bear speed: over 30 miles per hour.",
+    "link": "https://www.nps.gov/yell/learn/nature/bears.htm"
+   }
+  ],
+  "pin": "Run, climb or stand still? Be honest.",
+  "transcript": [
+   "Grizzly bear! Run!",
+   "Worst plan you have ever had.",
+   "Bears can run over forty-eight kilometres an hour.",
+   "Then I climb a tree!",
+   "Grizzlies climb too. And running makes them chase.",
+   "So what, I just stand there?",
+   "If it follows, stop. Hold your ground. Rangers say so.",
+   "Standing still. Next to a bear.",
+   "Run, climb or stand still?"
+  ],
+  "checked": {
+   "claim": "Grizzlies can exceed 30 mph and can climb trees; the NPS advice is not to run or climb, and to hold your ground if a bear follows",
+   "verdict": "Confirmed"
+  },
+  "topic": "animals",
+  "img": "v/duo-9.jpg",
+  "checkedOn": "11 Dec 2026"
+ },
+ {
+  "show": "yup-and-nope",
+  "n": 10,
+  "slug": "could-you-outrun-an-ostrich",
+  "title": "Could you outrun an ostrich?",
+  "answer": "No. Ostriches sprint at about 70 km/h (43 mph) and can cruise at around 50 km/h for about half an hour, with strides of up to 5 metres. They are the fastest birds on land.",
+  "notes": [
+   {
+    "text": "San Diego Zoo Wildlife Alliance, \"Ostrich\".",
+    "link": "https://animals.sandiegozoo.org/animals/ostrich"
+   },
+   {
+    "text": "Encyclopedia of Life, ostrich (Struthio camelus): about 50 km/h for around 30 minutes.",
+    "link": "https://eol.org/pages/45510664"
+   }
+  ],
+  "pin": "Race it or hide? Vote.",
+  "transcript": [
+   "An ostrich? It is a bird. I can take a bird.",
+   "It sprints at about seventy kilometres an hour.",
+   "Fine. But only for a few seconds!",
+   "It can cruise at fifty. For around half an hour.",
+   "Half an hour?!",
+   "Longer than most people jog.",
+   "Then I hide.",
+   "Smart. Fastest bird on land. Not you.",
+   "Rude.",
+   "Race it or hide?"
+  ],
+  "checked": {
+   "claim": "Ostriches reach about 70 km/h in short sprints and hold about 50 km/h for around half an hour",
+   "verdict": "Confirmed"
+  },
+  "topic": "animals",
+  "img": "v/duo-10.jpg",
+  "checkedOn": "11 Dec 2026"
+ },
+ {
+  "show": "murmur",
+  "n": 6,
+  "slug": "one-baby-in-42-is-a-twin",
+  "title": "One baby in 42 is a twin",
+  "answer": "About one baby in 42 born today is a twin: some 1.6 million pairs of twins a year, more than ever before. The twin birth rate has risen by about a third since the 1980s, from 9.1 to 12.0 per 1,000 deliveries, and eight in ten twin births are in Africa and Asia.",
+  "notes": [
+   {
+    "text": "Monden, Pison & Smits (2021), \"Twin Peaks: more twinning in humans than ever before\", Human Reproduction 36(6), 1666–1673.",
+    "link": "https://doi.org/10.1093/humrep/deab029"
+   }
+  ],
+  "pin": "Are you a twin? Tag yours.",
+  "transcript": [
+   "I'm Murmur. Everyone alive, one dot per million.",
+   "Out of every forty-two babies born…",
+   "one is a twin.",
+   "About 1.6 million pairs of twins a year.",
+   "More than ever before.",
+   "Up by a third since the nineteen-eighties.",
+   "Eight in ten twin births are in Africa and Asia.",
+   "Somewhere in me, two dots started together.",
+   "Are you a twin? Tag yours."
+  ],
+  "checked": {
+   "claim": "About 1 in 42 babies is a twin; about 1.6 million twin pairs a year; twinning up from 9.1 to 12.0 per 1,000 deliveries since the 1980s; 80% of twin births in Africa and Asia",
+   "verdict": "Confirmed"
+  },
+  "topic": "humans",
+  "img": "v/murmur-6.jpg",
+  "checkedOn": "11 Dec 2026"
+ },
+ {
+  "show": "yup-and-nope",
+  "n": 11,
+  "slug": "could-you-outrun-a-moose",
+  "title": "Could you outrun a moose?",
+  "answer": "Not on a straight line: a moose can hit about 56 km/h (35 mph) in short bursts. But unlike with a bear, park rangers say it is fine to run from a moose, which usually does not chase far. Zigzag and get behind a tree or something solid; moose do not corner well.",
+  "notes": [
+   {
+    "text": "US National Park Service (Denali), \"Moose safety\".",
+    "link": "https://www.nps.gov/dena/planyourvisit/moose-safety.htm"
+   },
+   {
+    "text": "National Geographic, \"Moose\": up to 35 miles an hour over short distances.",
+    "link": "https://www.nationalgeographic.com/animals/mammals/facts/moose"
+   }
+  ],
+  "pin": "Bear or moose: which one do you run from?",
+  "transcript": [
+   "A moose! Stand still. Hold your ground!",
+   "It can hit fifty-six kilometres an hour.",
+   "So I stand still. Like with the bear!",
+   "Wrong animal. With a moose, rangers say run.",
+   "Run?! It is faster than me!",
+   "Zigzag. Get behind a tree. They do not corner well.",
+   "Bear: stand. Moose: run. Got it.",
+   "Run, stand or hide?"
+  ],
+  "checked": {
+   "claim": "Moose can run about 35 mph in short bursts; NPS advice is that, unlike with bears, it is OK to run from a moose and get behind something solid",
+   "verdict": "Confirmed"
+  },
+  "topic": "animals",
+  "img": "v/duo-11.jpg",
+  "checkedOn": "11 Dec 2026"
+ },
+ {
+  "show": "oob",
+  "n": 11,
+  "slug": "gifts",
+  "title": "An alien studies human gifts",
+  "answer": "Once a year humans buy things for each other. When an economist asked students what their gifts were really worth to them, the average answer was about 84% of the price paid. Gifts from aunts, uncles and grandparents did worst; gifts from friends, parents and partners did best.",
+  "notes": [
+   {
+    "text": "Waldfogel, J. (1993), \"The Deadweight Loss of Christmas\", American Economic Review 83(5), 1328–1336.",
+    "link": "https://www.aeaweb.org/research/is-gift-giving-a-good-idea"
+   }
+  ],
+  "pin": "What is the worst gift you ever got?",
+  "transcript": [
+   "Field report eleven. Subject: humans.",
+   "Once a year, they buy things for each other.",
+   "Then they pretend to like them.",
+   "An economist asked students what each gift was really worth to them.",
+   "On average: about eighty-four percent of the price.",
+   "Lowest: gifts from aunts, uncles, grandparents.",
+   "Highest: friends, parents, partners.",
+   "Verdict:",
+   "Inefficient. They will do it again next year.",
+   "What is the worst gift you ever got?"
+  ],
+  "checked": {
+   "claim": "Recipients valued gifts at about 84% of their price on average; lowest for gifts from aunts, uncles and grandparents, highest from friends, parents and partners",
+   "verdict": "Confirmed"
+  },
+  "topic": "humans",
+  "img": "v/oob-11.jpg",
+  "checkedOn": "11 Dec 2026"
+ },
+ {
+  "show": "tess",
+  "n": 7,
+  "slug": "the-ship-that-leaves-a-sealed-bottle-it-is-geometry",
+  "title": "The ship that leaves a sealed bottle (it is geometry)",
+  "answer": "A ship in a corked bottle is built through the neck with tweezers. Tess does not need the neck: to a flat creature a bottle is a closed loop it cannot enter, but you could reach in from above. Tess reaches in the same way, from a fourth direction, and the glass and cork stay untouched.",
+  "notes": [
+   {
+    "text": "Standard four-dimensional geometry; see \"Flatland\" (1884).",
+    "link": null
+   }
+  ],
+  "pin": "What would you hide in a bottle?",
+  "transcript": [
+   "A ship in a sealed bottle.",
+   "People build these through the neck. With tweezers. For weeks.",
+   "I do not need the neck.",
+   "I reach in from my direction.",
+   "And out.",
+   "Cork still in. Glass untouched.",
+   "Meet Sam. He lives on a flat page.",
+   "To Sam, a bottle is a closed loop. No way in.",
+   "You could. From above.",
+   "I did the same. One direction higher.",
+   "What would you hide in a bottle?"
+  ],
+  "checked": {
+   "claim": "A being moving in a fourth dimension could reach inside a closed 3D object without breaking it, as we can reach inside a closed 2D shape",
+   "verdict": "Confirmed"
+  },
+  "topic": "maths",
+  "img": "v/tess-7.jpg",
+  "checkedOn": "11 Dec 2026"
  }
 ]
